@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="auth-screen">
+  <div class="auth-content">
+    <div class="auth-header">
+      <a href="/signin" class="auth-logo" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;">
+        <img src="/static/images/icon-taaraa-logo.svg?v=20261228a" alt="TAARAA OS" class="auth-brand-logo-icon" style="width:34px;height:34px;border-radius:8px;flex-shrink:0;" />
+        <span style="display:inline-flex;align-items:flex-start;line-height:1;">
+          <span class="brand">TAARAA DIY</span><sup style="position:relative;top:-2px;margin-left:2px;font-size:10px;font-weight:800;">™</sup>
+        </span>
+      </a>
+    </div>
+    <div class="auth-card" id="stakeholder-signin-mount"></div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/stakeholder-auth.js?v=20261231c"></script>
+{% endblock %}

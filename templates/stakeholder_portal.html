@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block head_extra %}
+{% if role == 'proof-runner' %}
+<link rel="stylesheet" href="/static/css/proof-runner.css?v=20261231a" />
+{% endif %}
+{% endblock %}
+{% block body %}
+<div id="stakeholder-portal-root" data-role="{{ role }}" data-initial-screen="{{ initial_screen }}"></div>
+{% endblock %}
+{% block scripts %}
+{% if role == 'proof-runner' %}
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js" defer></script>
+<script src="/static/js/photorealistic-generator-pr.js?v=20261231a"></script>
+<script src="/static/js/proof-runner.js?v=20261231c"></script>
+{% else %}
+<script src="/static/js/photorealistic-generator.js?v=20261221m"></script>
+<script src="/static/js/stakeholder.js?v=20261228a"></script>
+{% endif %}
+{% endblock %}
